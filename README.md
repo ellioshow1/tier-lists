@@ -69,6 +69,6 @@ then open http://127.0.0.1:8793/. Opening `index.html` straight from disk does n
 
 ## Data
 
-The Sydney cinema list was checked in December 2026 against the Hoyts, Event, Reading, Palace, Dendy and United websites, current maps listings, and OpenStreetMap (© OpenStreetMap contributors, ODbL). Closed venues are left out; seasonal outdoor screens (Moonlight, OpenAir and so on) are included. Anyone can add a missing one in the app with **+ Add your own**.
+The Sydney cinema list was checked in December 2026 against the Hoyts, Event, Reading, Palace, Dendy and United websites, current maps listings, and OpenStreetMap (© OpenStreetMap contributors, ODbL). Tile photos are freely licensed (Wikimedia Commons, plus Flickr found via Openverse), resized and cropped, with every author and licence listed under **Photo credits** in the app. Closed venues are left out; seasonal outdoor screens (Moonlight, OpenAir and so on) are included. Anyone can add a missing one in the app with **+ Add your own**.
 
 Drag and drop uses [SortableJS](https://github.com/SortableJS/Sortable) (MIT), loaded from jsDelivr.
