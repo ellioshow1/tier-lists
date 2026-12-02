@@ -39,6 +39,7 @@ Each list is one JSON file in `categories/`. Nothing else needs to change.
 | `filters` | no | Dropdowns over the Unranked pool, e.g. `{ "key": "platform", "label": "Platform" }`. Each `key` reads `item.tags[key]` |
 | `colorBy` + `colors` | no | Colour each tile by one of its tags, e.g. `"colorBy": "chain"` with `"colors": { "Hoyts": "#ff4d5e" }` |
 | `credits` | no | Small print under the list (sources, last updated) |
+| `imageStyle` | no | `"cover"` (default): the picture fills the tile with a caption, good for memes and box art. `"background"`: the picture sits behind the normal tile text (badge, label, subtitle), as on the cinema tiles |
 
 ### Item fields
 
@@ -50,6 +51,7 @@ Each list is one JSON file in `categories/`. Nothing else needs to change.
 | `subtitle` | no | Small grey line on the tile |
 | `badge` | no | Small coloured word at the top of the tile |
 | `image` | no | Picture for the tile. A path relative to `categories/` (e.g. `images/video-games/zelda.jpg`) or a full `https://` link. With an image, `label` becomes a caption; leave `label` as `""` for picture-only tiles (memes) |
+| `credit` | no | `{ "author", "license", "url" }` for the picture. Any list with credits gets a **Photo credits** link under it, which Creative Commons photos need |
 | `color` | no | Tile colour, overriding `colorBy` |
 | `tags` | no | Values for the filters, e.g. `{ "platform": "Nintendo" }` |
 

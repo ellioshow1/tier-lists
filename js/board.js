@@ -178,7 +178,11 @@ export class Board {
         h('div', { class: 'actions' }, actions)),
       banner,
       h('div', { class: 'layout' }, this.tiersEl, pool),
-      cat.credits ? h('p', { class: 'credits' }, cat.credits) : null,
+      cat.credits || cat.items.some((i) => i.credit)
+        ? h('p', { class: 'credits' },
+          cat.credits,
+          cat.items.some((i) => i.credit) ? [' ', h('button', { class: 'linkish', 'data-act': 'photo-credits' }, 'Photo credits')] : null)
+        : null,
       this.placebar);
 
     page.addEventListener('click', (e) => this.onClick(e));
@@ -199,13 +203,20 @@ export class Board {
 
   tile(it) {
     const el = h('div', {
-      class: 'tile' + (it.image ? ' has-img' : '') + (it.id === this.selected ? ' selected' : ''),
+      class: 'tile' + (it.id === this.selected ? ' selected' : ''),
       'data-id': it.id,
       title: it.subtitle && !it.name.includes(it.subtitle) ? `${it.name} · ${it.subtitle}` : it.name,
       style: `--c:${it.color}`,
       tabindex: this.readonly ? null : '0',
     });
-    if (it.image) {
+    if (it.image && this.cat.imageStyle === 'background') {
+      el.classList.add('has-bg');
+      el.append(h('img', { class: 'tile-bg', src: it.image, alt: '', loading: 'lazy', decoding: 'async', draggable: 'false' }));
+      if (it.badge) el.append(h('span', { class: 'tile-badge' }, it.badge));
+      el.append(h('span', { class: 'tile-label' }, it.label));
+      if (it.subtitle && it.subtitle !== it.label) el.append(h('span', { class: 'tile-sub' }, it.subtitle));
+    } else if (it.image) {
+      el.classList.add('has-img');
       el.append(h('img', { src: it.image, alt: it.name, loading: 'lazy', draggable: 'false' }));
       if (it.label) el.append(h('span', { class: 'tile-cap' }, it.label));
     } else {
@@ -379,6 +390,7 @@ export class Board {
     if (act === 'image') return this.saveImage();
     if (act === 'reset') return this.reset();
     if (act === 'add-item') return this.addItem();
+    if (act === 'photo-credits') return this.photoCredits();
     if (act === 'add-tier') {
       this.state.tiers.push({ id: uid('t'), label: 'New', color: SWATCHES[this.state.tiers.length % SWATCHES.length], items: [] });
       this.save();
@@ -459,6 +471,19 @@ export class Board {
     this.save();
     this.renderPool();
     this.select(c.id);
+  }
+
+  async photoCredits() {
+    const rows = this.cat.items.filter((i) => i.credit).map((i) => h('li', null,
+      h('strong', null, i.name), h('br'),
+      'Photo: ', i.credit.author, i.credit.license ? ` · ${i.credit.license}` : '',
+      i.credit.url ? [' · ', h('a', { href: i.credit.url, target: '_blank', rel: 'noopener' }, 'source')] : null));
+    const form = h('form', { method: 'dialog', class: 'dlg-form' },
+      h('h3', null, 'Photo credits'),
+      h('p', { class: 'muted' }, 'Photos are used under their licences, resized and cropped to fit the tiles. Tap "source" for the original and the full licence.'),
+      h('ul', { class: 'credit-list' }, rows),
+      h('div', { class: 'dlg-foot' }, h('button', { class: 'btn primary', value: 'cancel' }, 'Close')));
+    await openDialog(form);
   }
 
   async deleteCustom(id) {

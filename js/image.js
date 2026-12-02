@@ -50,15 +50,61 @@ function wrap(g, text, maxW, maxLines) {
   return lines.map((l) => fit(g, l, maxW));
 }
 
-function drawTile(g, it, x, y, w, hgt, img) {
+function drawCover(g, img, x, y, w, hgt) {
+  const s = Math.max(w / img.width, hgt / img.height);
+  g.drawImage(img, x + (w - img.width * s) / 2, y + (hgt - img.height * s) / 2, img.width * s, img.height * s);
+}
+
+// Photo behind the text: darkened towards the bottom, badge as a pill, name and subtitle at the bottom.
+function drawBackdropTile(g, it, x, y, w, hgt, img) {
+  drawCover(g, img, x, y, w, hgt);
+  const grad = g.createLinearGradient(0, y, 0, y + hgt);
+  grad.addColorStop(0, 'rgba(10,11,14,.25)');
+  grad.addColorStop(0.35, 'rgba(10,11,14,.15)');
+  grad.addColorStop(1, 'rgba(10,11,14,.92)');
+  g.fillStyle = grad;
+  g.fillRect(x, y, w, hgt);
+  g.fillStyle = it.color;
+  g.fillRect(x, y, w, 3);
+  if (it.badge) {
+    g.font = `800 9px ${FONT}`;
+    const t = fit(g, it.badge.toUpperCase(), w - 22);
+    const bw = g.measureText(t).width + 10;
+    g.fillStyle = 'rgba(8,9,12,.78)';
+    rr(g, x + 5, y + 7, bw, 15, 4);
+    g.fill();
+    g.fillStyle = it.color;
+    g.fillText(t, x + 10, y + 18);
+  }
+  const hasSub = it.subtitle && it.subtitle !== it.label;
+  g.font = `700 13px ${FONT}`;
+  const lines = wrap(g, it.label, w - 14, 2);
+  let ty = y + hgt - (hasSub ? 21 : 9) - (lines.length - 1) * 15;
+  g.shadowColor = 'rgba(0,0,0,.8)';
+  g.shadowBlur = 3;
+  g.fillStyle = '#ffffff';
+  for (const line of lines) {
+    g.fillText(line, x + 7, ty);
+    ty += 15;
+  }
+  if (hasSub) {
+    g.font = `500 10.5px ${FONT}`;
+    g.fillStyle = '#d9dce3';
+    g.fillText(fit(g, it.subtitle, w - 14), x + 7, y + hgt - 8);
+  }
+  g.shadowBlur = 0;
+}
+
+function drawTile(g, it, x, y, w, hgt, img, imageStyle) {
   g.save();
   rr(g, x, y, w, hgt, 8);
   g.clip();
   g.fillStyle = '#23262e';
   g.fillRect(x, y, w, hgt);
-  if (img) {
-    const s = Math.max(w / img.width, hgt / img.height);
-    g.drawImage(img, x + (w - img.width * s) / 2, y + (hgt - img.height * s) / 2, img.width * s, img.height * s);
+  if (img && imageStyle === 'background') {
+    drawBackdropTile(g, it, x, y, w, hgt, img);
+  } else if (img) {
+    drawCover(g, img, x, y, w, hgt);
     if (it.label) {
       const grad = g.createLinearGradient(0, y + hgt - 30, 0, y + hgt);
       grad.addColorStop(0, 'rgba(0,0,0,0)');
@@ -163,7 +209,7 @@ export async function renderImage({ cat, tiers, items, author, url }) {
       if (!it) return;
       const cx = pad + labelW + gap + (j % cols) * (tileW + gap);
       const cy = y + gap + Math.floor(j / cols) * (tileH + gap);
-      drawTile(g, it, cx, cy, tileW, tileH, imgs.get(id));
+      drawTile(g, it, cx, cy, tileW, tileH, imgs.get(id), cat.imageStyle);
     });
     g.fillStyle = '#0b0b0e';
     g.fillRect(pad, y + rh - 1, W - pad * 2, 1);

@@ -62,6 +62,12 @@ export function resolveImage(src, base = CATEGORY_DIR) {
   }
 }
 
+function normaliseCredit(c) {
+  if (!c || typeof c !== 'object') return null;
+  const url = resolveImage(c.url);
+  return { author: String(c.author || 'Unknown'), license: String(c.license || ''), url };
+}
+
 function normalise(raw, id) {
   const colors = raw.colors || {};
   const colorBy = raw.colorBy || null;
@@ -79,6 +85,7 @@ function normalise(raw, id) {
       subtitle: it.subtitle ? String(it.subtitle) : '',
       badge: it.badge ? String(it.badge) : '',
       image: resolveImage(it.image),
+      credit: normaliseCredit(it.credit),
       color: validColor(it.color || (colorBy && colors[tags[colorBy]]), '#9aa1ad'),
       tags,
     });
@@ -91,6 +98,8 @@ function normalise(raw, id) {
     description: raw.description || '',
     itemNoun: raw.itemNoun || 'items',
     credits: raw.credits || '',
+    // "background": photo sits behind the tile text. "cover" (default): photo fills the tile with a caption.
+    imageStyle: raw.imageStyle === 'background' ? 'background' : 'cover',
     filters: (raw.filters || []).filter((f) => f && f.key),
     tiers: tiers.map((t) => ({ label: String(t.label ?? ''), color: validColor(t.color) })),
     items,
