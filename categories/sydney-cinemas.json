@@ -19,7 +19,7 @@
     "Independent": "#4ade80",
     "Pop-up": "#f472b6"
   },
-  "credits": "Venue list checked December 2026 against the Hoyts, Event, Reading, Palace, Dendy and United websites, current maps listings, and OpenStreetMap (© OpenStreetMap contributors). Covers Greater Sydney incl. the Blue Mountains and Hawkesbury; temporarily closed venues are left out.",
+  "credits": "Venue list checked December 2026 against the Hoyts, Event, Reading, Palace, Dendy and United websites, current maps listings, and OpenStreetMap (© OpenStreetMap contributors). Covers Greater Sydney incl. the Blue Mountains and Hawkesbury. Closed venues are left out; seasonal outdoor screens are in. Missing one? Use + Add your own.",
   "items": [
     { "id": "hoyts-bankstown", "name": "Hoyts Bankstown", "label": "Bankstown", "badge": "Hoyts", "tags": { "region": "South West", "chain": "Hoyts", "type": "Multiplex" } },
     { "id": "hoyts-blacktown", "name": "Hoyts Blacktown", "label": "Blacktown", "badge": "Hoyts", "tags": { "region": "Western Sydney", "chain": "Hoyts", "type": "Multiplex" } },
