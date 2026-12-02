@@ -1,0 +1,44 @@
+{
+  "title": "Video Games",
+  "emoji": "🎮",
+  "description": "One line shown on the home page card.",
+  "itemNoun": "games",
+
+  "tiers": [
+    { "label": "S", "color": "#ff7f7f" },
+    { "label": "A", "color": "#ffbf7f" },
+    { "label": "B", "color": "#ffdf7f" },
+    { "label": "C", "color": "#ffff7f" },
+    { "label": "D", "color": "#bfff7f" },
+    { "label": "F", "color": "#7fbfff" }
+  ],
+
+  "filters": [
+    { "key": "platform", "label": "Platform" }
+  ],
+  "colorBy": "platform",
+  "colors": {
+    "Nintendo": "#ff4d5e",
+    "PlayStation": "#5b9dff"
+  },
+
+  "credits": "Optional note shown under the list (sources, last updated...).",
+
+  "items": [
+    {
+      "id": "example-text-item",
+      "name": "Full name used for search and tooltips",
+      "label": "Short tile text",
+      "subtitle": "Small grey line",
+      "badge": "Nintendo",
+      "tags": { "platform": "Nintendo" }
+    },
+    {
+      "id": "example-image-item",
+      "name": "An item with a picture",
+      "label": "Caption (leave out for image only)",
+      "image": "images/video-games/example.jpg",
+      "tags": { "platform": "PlayStation" }
+    }
+  ]
+}

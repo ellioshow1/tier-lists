@@ -1,0 +1,88 @@
+{
+  "title": "Sydney Cinemas",
+  "emoji": "🎬",
+  "description": "Every cinema in Greater Sydney, from the big multiplexes to the art deco indies, drive-ins and outdoor screens.",
+  "itemNoun": "cinemas",
+  "filters": [
+    { "key": "region", "label": "Region" },
+    { "key": "chain", "label": "Chain" },
+    { "key": "type", "label": "Type" }
+  ],
+  "colorBy": "chain",
+  "colors": {
+    "Hoyts": "#ff4d5e",
+    "Event": "#ff9a3c",
+    "Reading": "#5b9dff",
+    "Palace": "#e0b450",
+    "Dendy": "#b18cff",
+    "United": "#3fd0e6",
+    "Independent": "#4ade80",
+    "Pop-up": "#f472b6"
+  },
+  "credits": "Venue list checked December 2026 against the Hoyts, Event, Reading, Palace, Dendy and United websites, current maps listings, and OpenStreetMap (© OpenStreetMap contributors). Covers Greater Sydney incl. the Blue Mountains and Hawkesbury; temporarily closed venues are left out.",
+  "items": [
+    { "id": "hoyts-bankstown", "name": "Hoyts Bankstown", "label": "Bankstown", "badge": "Hoyts", "tags": { "region": "South West", "chain": "Hoyts", "type": "Multiplex" } },
+    { "id": "hoyts-blacktown", "name": "Hoyts Blacktown", "label": "Blacktown", "badge": "Hoyts", "tags": { "region": "Western Sydney", "chain": "Hoyts", "type": "Multiplex" } },
+    { "id": "hoyts-broadway", "name": "Hoyts Broadway", "label": "Broadway", "badge": "Hoyts", "tags": { "region": "City & Inner", "chain": "Hoyts", "type": "Multiplex" } },
+    { "id": "hoyts-chatswood-mandarin", "name": "Hoyts Chatswood Mandarin", "label": "Chatswood Mandarin", "subtitle": "Chatswood", "badge": "Hoyts", "tags": { "region": "North Shore & Ryde", "chain": "Hoyts", "type": "Multiplex" } },
+    { "id": "hoyts-chatswood-westfield", "name": "Hoyts Chatswood Westfield", "label": "Chatswood Westfield", "subtitle": "Chatswood", "badge": "Hoyts", "tags": { "region": "North Shore & Ryde", "chain": "Hoyts", "type": "Multiplex" } },
+    { "id": "hoyts-cronulla", "name": "Hoyts Cronulla", "label": "Cronulla", "badge": "Hoyts", "tags": { "region": "South & St George", "chain": "Hoyts", "type": "Multiplex" } },
+    { "id": "hoyts-eastgardens", "name": "Hoyts Eastgardens", "label": "Eastgardens", "badge": "Hoyts", "tags": { "region": "Eastern Suburbs", "chain": "Hoyts", "type": "Multiplex" } },
+    { "id": "hoyts-entertainment-quarter", "name": "Hoyts Entertainment Quarter", "label": "Entertainment Quarter", "subtitle": "Moore Park", "badge": "Hoyts", "tags": { "region": "Eastern Suburbs", "chain": "Hoyts", "type": "Multiplex" } },
+    { "id": "hoyts-mt-druitt", "name": "Hoyts Mt Druitt", "label": "Mt Druitt", "subtitle": "Mount Druitt", "badge": "Hoyts", "tags": { "region": "Western Sydney", "chain": "Hoyts", "type": "Multiplex" } },
+    { "id": "hoyts-penrith", "name": "Hoyts Penrith", "label": "Penrith", "badge": "Hoyts", "tags": { "region": "Western Sydney", "chain": "Hoyts", "type": "Multiplex" } },
+    { "id": "hoyts-warringah-mall", "name": "Hoyts Warringah Mall", "label": "Warringah Mall", "subtitle": "Brookvale", "badge": "Hoyts", "tags": { "region": "Northern Beaches", "chain": "Hoyts", "type": "Multiplex" } },
+    { "id": "hoyts-wetherill-park", "name": "Hoyts Wetherill Park", "label": "Wetherill Park", "badge": "Hoyts", "tags": { "region": "Western Sydney", "chain": "Hoyts", "type": "Multiplex" } },
+
+    { "id": "event-bondi-junction", "name": "Event Cinemas Bondi Junction", "label": "Bondi Junction", "badge": "Event", "tags": { "region": "Eastern Suburbs", "chain": "Event", "type": "Multiplex" } },
+    { "id": "event-burwood", "name": "Event Cinemas Burwood", "label": "Burwood", "badge": "Event", "tags": { "region": "Inner West", "chain": "Event", "type": "Multiplex" } },
+    { "id": "event-campbelltown", "name": "Event Cinemas Campbelltown", "label": "Campbelltown", "subtitle": "Macarthur Square", "badge": "Event", "tags": { "region": "South West", "chain": "Event", "type": "Multiplex" } },
+    { "id": "event-castle-hill", "name": "Event Cinemas Castle Hill", "label": "Castle Hill", "badge": "Event", "tags": { "region": "Hills & Hawkesbury", "chain": "Event", "type": "Multiplex" } },
+    { "id": "event-ed-square", "name": "Event Cinemas Ed Square", "label": "Ed Square", "subtitle": "Edmondson Park", "badge": "Event", "tags": { "region": "South West", "chain": "Event", "type": "Multiplex" } },
+    { "id": "event-george-street", "name": "Event Cinemas George Street", "label": "George Street", "subtitle": "Sydney CBD", "badge": "Event", "tags": { "region": "City & Inner", "chain": "Event", "type": "Multiplex" } },
+    { "id": "event-hornsby", "name": "Event Cinemas Hornsby", "label": "Hornsby", "badge": "Event", "tags": { "region": "North Shore & Ryde", "chain": "Event", "type": "Multiplex" } },
+    { "id": "event-hurstville", "name": "Event Cinemas Hurstville", "label": "Hurstville", "badge": "Event", "tags": { "region": "South & St George", "chain": "Event", "type": "Multiplex" } },
+    { "id": "event-imax-sydney", "name": "IMAX Sydney", "label": "IMAX Sydney", "subtitle": "Darling Harbour", "badge": "Event", "tags": { "region": "City & Inner", "chain": "Event", "type": "Multiplex" } },
+    { "id": "event-liverpool", "name": "Event Cinemas Liverpool", "label": "Liverpool", "badge": "Event", "tags": { "region": "South West", "chain": "Event", "type": "Multiplex" } },
+    { "id": "event-macquarie", "name": "Event Cinemas Macquarie", "label": "Macquarie", "subtitle": "Macquarie Park", "badge": "Event", "tags": { "region": "North Shore & Ryde", "chain": "Event", "type": "Multiplex" } },
+    { "id": "event-miranda", "name": "Event Cinemas Miranda", "label": "Miranda", "badge": "Event", "tags": { "region": "South & St George", "chain": "Event", "type": "Multiplex" } },
+    { "id": "event-parramatta", "name": "Event Cinemas Parramatta", "label": "Parramatta", "badge": "Event", "tags": { "region": "Western Sydney", "chain": "Event", "type": "Multiplex" } },
+    { "id": "event-top-ryde", "name": "Event Cinemas Top Ryde City", "label": "Top Ryde City", "subtitle": "Ryde", "badge": "Event", "tags": { "region": "North Shore & Ryde", "chain": "Event", "type": "Multiplex" } },
+    { "id": "event-skyline-drive-in", "name": "Skyline Drive-In Blacktown", "label": "Skyline Drive-In", "subtitle": "Blacktown", "badge": "Event", "tags": { "region": "Western Sydney", "chain": "Event", "type": "Outdoor & drive-in" } },
+    { "id": "event-moonlight-sydney", "name": "Moonlight Cinema Sydney", "label": "Moonlight Cinema", "subtitle": "Centennial Park", "badge": "Event", "tags": { "region": "Eastern Suburbs", "chain": "Event", "type": "Outdoor & drive-in" } },
+
+    { "id": "reading-auburn", "name": "Reading Cinemas Auburn", "label": "Auburn", "badge": "Reading", "tags": { "region": "Western Sydney", "chain": "Reading", "type": "Multiplex" } },
+    { "id": "reading-rhodes", "name": "Reading Cinemas Rhodes", "label": "Rhodes", "badge": "Reading", "tags": { "region": "Inner West", "chain": "Reading", "type": "Multiplex" } },
+    { "id": "reading-rouse-hill", "name": "Reading Cinemas Rouse Hill", "label": "Rouse Hill", "badge": "Reading", "tags": { "region": "Hills & Hawkesbury", "chain": "Reading", "type": "Multiplex" } },
+
+    { "id": "palace-central", "name": "Palace Central", "label": "Central", "subtitle": "Chippendale", "badge": "Palace", "tags": { "region": "City & Inner", "chain": "Palace", "type": "Indie & arthouse" } },
+    { "id": "palace-norton-street", "name": "Palace Norton Street", "label": "Norton Street", "subtitle": "Leichhardt", "badge": "Palace", "tags": { "region": "Inner West", "chain": "Palace", "type": "Indie & arthouse" } },
+    { "id": "palace-moore-park", "name": "Palace Moore Park", "label": "Moore Park", "subtitle": "Entertainment Quarter", "badge": "Palace", "tags": { "region": "Eastern Suburbs", "chain": "Palace", "type": "Indie & arthouse" } },
+
+    { "id": "dendy-newtown", "name": "Dendy Newtown", "label": "Newtown", "badge": "Dendy", "tags": { "region": "Inner West", "chain": "Dendy", "type": "Indie & arthouse" } },
+
+    { "id": "united-avalon", "name": "United Cinemas Avalon", "label": "Avalon", "subtitle": "Avalon Beach", "badge": "United", "tags": { "region": "Northern Beaches", "chain": "United", "type": "Multiplex" } },
+    { "id": "united-collaroy", "name": "United Cinemas Collaroy", "label": "Collaroy", "badge": "United", "tags": { "region": "Northern Beaches", "chain": "United", "type": "Multiplex" } },
+    { "id": "united-warriewood", "name": "United Cinemas Warriewood", "label": "Warriewood", "badge": "United", "tags": { "region": "Northern Beaches", "chain": "United", "type": "Multiplex" } },
+    { "id": "united-narellan", "name": "United Cinemas Narellan", "label": "Narellan", "badge": "United", "tags": { "region": "South West", "chain": "United", "type": "Multiplex" } },
+    { "id": "united-the-edge", "name": "United Cinemas The Edge", "label": "The Edge", "subtitle": "Katoomba", "badge": "United", "tags": { "region": "Blue Mountains", "chain": "United", "type": "Multiplex" } },
+
+    { "id": "ritz-randwick", "name": "Ritz Cinemas Randwick", "label": "The Ritz", "subtitle": "Randwick", "badge": "Indie", "tags": { "region": "Eastern Suburbs", "chain": "Independent", "type": "Indie & arthouse" } },
+    { "id": "hayden-orpheum", "name": "Hayden Orpheum Picture Palace", "label": "Hayden Orpheum", "subtitle": "Cremorne", "badge": "Indie", "tags": { "region": "North Shore & Ryde", "chain": "Independent", "type": "Indie & arthouse" } },
+    { "id": "roseville-cinemas", "name": "Roseville Cinemas", "label": "Roseville Cinemas", "subtitle": "Roseville", "badge": "Indie", "tags": { "region": "North Shore & Ryde", "chain": "Independent", "type": "Indie & arthouse" } },
+    { "id": "golden-age", "name": "Golden Age Cinema & Bar", "label": "Golden Age", "subtitle": "Surry Hills", "badge": "Indie", "tags": { "region": "City & Inner", "chain": "Independent", "type": "Indie & arthouse" } },
+    { "id": "reservoir-cinema", "name": "The Reservoir Cinema", "label": "The Reservoir", "subtitle": "Surry Hills", "badge": "Indie", "tags": { "region": "City & Inner", "chain": "Independent", "type": "Indie & arthouse" } },
+    { "id": "govindas-movie-room", "name": "Govinda's Movie Room", "label": "Govinda's Movie Room", "subtitle": "Darlinghurst", "badge": "Indie", "tags": { "region": "City & Inner", "chain": "Independent", "type": "Indie & arthouse" } },
+    { "id": "odeon-hornsby", "name": "Odeon Cinema Hornsby", "label": "Odeon Hornsby", "subtitle": "Hornsby", "badge": "Indie", "tags": { "region": "North Shore & Ryde", "chain": "Independent", "type": "Indie & arthouse" } },
+    { "id": "dumaresq-street", "name": "Dumaresq Street Cinema", "label": "Dumaresq Street", "subtitle": "Campbelltown", "badge": "Indie", "tags": { "region": "South West", "chain": "Independent", "type": "Indie & arthouse" } },
+    { "id": "glenbrook-cinema", "name": "Glenbrook Cinema", "label": "Glenbrook Cinema", "subtitle": "Glenbrook", "badge": "Indie", "tags": { "region": "Blue Mountains", "chain": "Independent", "type": "Indie & arthouse" } },
+    { "id": "mount-vic-flicks", "name": "Mount Vic Flicks", "label": "Mount Vic Flicks", "subtitle": "Mount Victoria", "badge": "Indie", "tags": { "region": "Blue Mountains", "chain": "Independent", "type": "Indie & arthouse" } },
+    { "id": "regent-richmond", "name": "The Regent Theatre Richmond", "label": "The Regent", "subtitle": "Richmond", "badge": "Indie", "tags": { "region": "Hills & Hawkesbury", "chain": "Independent", "type": "Indie & arthouse" } },
+
+    { "id": "westpac-openair", "name": "Westpac OpenAir", "label": "OpenAir", "subtitle": "Mrs Macquarie's Point", "badge": "Pop-up", "tags": { "region": "City & Inner", "chain": "Pop-up", "type": "Outdoor & drive-in" } },
+    { "id": "sunset-cinema-north-sydney", "name": "Sunset Cinema North Sydney", "label": "Sunset Cinema", "subtitle": "North Sydney", "badge": "Pop-up", "tags": { "region": "North Shore & Ryde", "chain": "Pop-up", "type": "Outdoor & drive-in" } },
+    { "id": "manly-open-air", "name": "Manly Open Air Cinema", "label": "Manly Open Air", "subtitle": "Manly", "badge": "Pop-up", "tags": { "region": "Northern Beaches", "chain": "Pop-up", "type": "Outdoor & drive-in" } },
+    { "id": "movin-bed", "name": "Mov'in Bed", "label": "Mov'in Bed", "subtitle": "Pyrmont", "badge": "Pop-up", "tags": { "region": "City & Inner", "chain": "Pop-up", "type": "Outdoor & drive-in" } },
+    { "id": "movin-boat", "name": "Mov'in Boat", "label": "Mov'in Boat", "subtitle": "Darling Harbour", "badge": "Pop-up", "tags": { "region": "City & Inner", "chain": "Pop-up", "type": "Outdoor & drive-in" } }
+  ]
+}
